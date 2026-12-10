@@ -9,9 +9,12 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
-
-Add code here
-
+```python
+lst = [1, 2, 3, 4, 5]
+total = sum(lst)
+print("The total is:", total)
+```
 ## Output
-
+![alt text](image.png)
 ## Result
+The expected output is verified
